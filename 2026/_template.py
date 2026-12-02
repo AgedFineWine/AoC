@@ -1,6 +1,6 @@
 from pathlib import Path
 
-DAY = 1 # REMEMBER TO CHANGE THIS
+DAY = 1 # TODO: REMEMBER TO CHANGE THIS
 
 def part1(data):
     pass
